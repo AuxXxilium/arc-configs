@@ -60,7 +60,7 @@ platforms:
       <<: [*productvers4-72, *productvers4-73, *productvers4-74]
   broadwell:
     dt: false
-    ccnt: "16"
+    ccnt: "24"
     synoinfo: *synoinfo
     productvers:
       <<: [*productvers4-72, *productvers4-73, *productvers4-74]
@@ -149,7 +149,7 @@ platforms:
       <<: [*productvers5-72, *productvers5-73, *productvers5-74]
   epyc7003:
     dt: true
-    ccnt: "16"
+    ccnt: "128"
     synoinfo:
       <<: *synoinfo
       supportsas: "no"
@@ -161,7 +161,7 @@ platforms:
       <<: [*productvers5-74]
   epyc7003ntb:
     dt: true
-    ccnt: "24"
+    ccnt: "128"
     synoinfo:
       <<: *synoinfo
       support_sed: "no"
@@ -170,7 +170,7 @@ platforms:
       <<: [*productvers5-74]
   icelaked:
     dt: true
-    ccnt: "16"
+    ccnt: "24"
     synoinfo:
       <<: *synoinfo
       netif_seq_by_dts: "no"
