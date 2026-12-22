@@ -441,15 +441,3 @@
   suffix: "alpha"
   macpre: 9009d0
   ports: 7
-"PAS7700":
-  prefix:
-    - "2600"
-  middle:
-    - "R6R"
-    - "S4R"
-    - "WAR"
-    - "WJR"
-    - "Y8R"
-  suffix: "alpha"
-  macpre: 9009d0
-  ports: 4

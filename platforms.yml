@@ -159,15 +159,6 @@ platforms:
       required_system_disk_number: "0"
     productvers:
       <<: [*productvers5-74]
-  epyc7003ntb:
-    dt: true
-    ccnt: "128"
-    synoinfo:
-      <<: *synoinfo
-      support_sed: "no"
-      netif_seq_by_dts: "no"
-    productvers:
-      <<: [*productvers5-74]
   icelaked:
     dt: true
     ccnt: "24"
